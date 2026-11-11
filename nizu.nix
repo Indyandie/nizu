@@ -599,7 +599,6 @@
     unstable.csvq
     unstable.csvlens
     unstable.sc-im
-    unstable.qsv
 
     # JSON
     jq

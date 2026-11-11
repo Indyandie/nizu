@@ -360,6 +360,18 @@
               installation_mode = "force_installed";
               updates_disabled = true;
             };
+
+            "{d7742d87-e61d-4b78-b8a1-b469842139fa}" = {
+              install_url = moz "vimium-ff";
+              installation_mode = "force_installed";
+              updates_disabled = true;
+            };
+
+            "keepassxc-browser@keepassxc.org" = {
+              install_url = moz "keepassxc-browser";
+              installation_mode = "force_installed";
+              updates_disabled = true;
+            };
           };
 
         # Extension configuration 

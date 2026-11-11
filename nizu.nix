@@ -185,29 +185,7 @@
         ## browsers
 
         # ladybird
-
-        unstable.brave
-        # (unstable.brave.override {
-        #   # https://peter.sh/experiments/chromium-command-line-switches/
-        #   # --enable-features=VaapiVideoDecodeLinuxGL
-        #   commandLineArgs = ''
-        #     --ignore-gpu-blocklist
-        #     --enable-zero-copy
-        #     --use-gl=egl
-        #     --use-angle=gl
-        #     --ozone-platform=wayland
-        #     --disable-gpu-blocklist
-        #     --enable-gl=opengl
-        #     --enable-features=VaapiVideoDecodeLinuxGL
-        #   '';
-        # })
-
-
-        # # neovim dependency
-        # gcc
-        # cl
-        # rocmPackages.llvm.clang
-        # zig
+        unstable.ungoogled-chromium
 
         # # rust
         # unstable.rustup

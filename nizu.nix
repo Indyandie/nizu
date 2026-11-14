@@ -183,6 +183,7 @@
         simple-completion-language-server
 
         ## browsers
+        unstable.brave-origin
 
         # ladybird
         unstable.ungoogled-chromium

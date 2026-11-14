@@ -5,6 +5,11 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
+
+    helium = {
+      url = "github:amaanq/helium-flake";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -12,6 +17,7 @@
     , nixpkgs
     , nixos-hardware
     , nixpkgs-unstable
+    , helium
       # inputs
     , ...
     }@attrs:
@@ -41,6 +47,10 @@
                   config.allowUnfree = true;
                 };
               })
+            ];
+
+            environment.systemPackages = [
+              helium.packages.x86_64-linux.default
             ];
           }
           nixos-hardware.nixosModules.framework-16-7040-amd

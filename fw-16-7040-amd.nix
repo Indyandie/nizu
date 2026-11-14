@@ -36,6 +36,8 @@
   ###```
 
 
+  # https://wiki.nixos.org/wiki/Polkit
+  security.polkit.enable = true;
 
   # Install the driver
   services.fprintd.enable = true;
@@ -46,6 +48,10 @@
   # services.fprintd.tod.driver = pkgs.libfprint-2-tod1-elan; # Elan(04f3:0c4b) driver
   # services.fprintd.tod.driver = pkgs.libfprint-2-tod1-vfs0090; # (Marked as broken as of 2025/04/23!) driver for 2016 ThinkPads
   # services.fprintd.tod.driver = pkgs.libfprint-2-tod1-goodix-550a; # Goodix 550a driver (from Lenovo)
+
+  # accept fingerprints for authentication prompts
+  security.pam.services.polkit-1.fprintAuth = true;
+  security.pam.services.sudo.fprintAuth = true;
 
   security.pam.services.gdm-fingerprint = lib.mkIf (config.services.fprintd.enable) {
     text = ''
@@ -66,5 +72,6 @@
       session    optional                    ${pkgs.gnome-keyring}/lib/security/pam_gnome_keyring.so auto_start
     '';
   };
+
 
 }

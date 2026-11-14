@@ -109,6 +109,7 @@
       socketActivation = true;
     };
 
+
     dictd = {
       enable = true;
 
@@ -137,8 +138,12 @@
       shell = pkgs.zsh;
 
       packages = with pkgs; [
+        # printer
+        system-config-printer
+
         # sounds - freedesktop
         sound-theme-freedesktop
+        lxqt.pavucontrol-qt
 
         # dprint
         dprint

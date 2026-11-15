@@ -89,7 +89,7 @@
     adwaita-qt6
     hyprland-qt-support  # https://wiki.hyprland.org/Hypr-Ecosystem/hyprland-qt-support/
 
-    hyprpolkitagent
+    unstable.hyprpolkitagent
 
     # night shift
     # hyprshade

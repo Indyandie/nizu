@@ -18,7 +18,7 @@
 
   security.pam.yubico = {
     enable = true;
-    debug = true;
+    # debug = true;
     mode = "challenge-response";
     # control = "required";
   };

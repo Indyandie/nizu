@@ -7,7 +7,7 @@
     nixos-hardware.url = "github:NixOS/nixos-hardware/master";
 
     helium = {
-      url = "github:amaanq/helium-flake";
+      url = "github:indyandie/helium-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

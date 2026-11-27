@@ -155,6 +155,10 @@
 
 
       packages = with pkgs; [
+        # QT
+        libsForQt5.qt5ct
+        kdePackages.qt6ct
+
         # printer
         system-config-printer
 

@@ -220,24 +220,24 @@
 
         unstable.ladybird
 
-        # # rust
+        ## rust
         # unstable.rustup
 
-        # # data sync
+        ## data sync
         unstable.syncthing
         localsend
 
-        # markdown
+        ## markdown
         mermaid-cli
+
+        ### notes
+        unstable.obsidian
 
         # graphs
         gnome-graphs
 
         # email
         unstable.protonmail-desktop
-
-        # notes
-        unstable.obsidian
 
         # sounds
         sound-theme-freedesktop

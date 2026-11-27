@@ -171,8 +171,8 @@
         unstable.tenacity
 
         # dprint
-        dprint
-        dprint-plugins.g-plane-malva # CSS
+        unstable.dprint
+        # unstable.dprint-plugins.g-plane-malva # CSS
         # dprint-plugins.dprint-plugin-biome # TS/JS
 
         # html

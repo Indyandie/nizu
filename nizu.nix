@@ -74,8 +74,8 @@
   # qt
   qt = {
     enable = true;
-    style = "gtk2";
-    platformTheme = "gtk2";
+    platformTheme = "qt5ct";
+    # style = "adwaita-dark";
   };
 
   services = {

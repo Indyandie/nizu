@@ -262,7 +262,10 @@
         #svg
         inkscape-with-extensions
 
-        # voxel
+        # 3D
+        unstable.blender
+
+        ## voxel
         goxel
 
         # games

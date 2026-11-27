@@ -164,7 +164,11 @@
 
         # sounds - freedesktop
         sound-theme-freedesktop
-        lxqt.pavucontrol-qt
+        unstable.lxqt.pavucontrol-qt
+        unstable.easyeffects
+        unstable.kooha
+        unstable.ocenaudio
+        unstable.tenacity
 
         # dprint
         dprint

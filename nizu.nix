@@ -213,10 +213,12 @@
         simple-completion-language-server
 
         ## browsers
-        unstable.brave-origin
-
-        # ladybird
         unstable.ungoogled-chromium
+
+        unstable.brave-origin
+        unstable.brave
+
+        unstable.ladybird
 
         # # rust
         # unstable.rustup

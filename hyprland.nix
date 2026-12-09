@@ -83,7 +83,7 @@
     # wl-screenrec
 
     # qt
-    libsForQt5.qt5.qtwayland
+    qt5.qtwayland
     kdePackages.qtwayland
     adwaita-qt
     adwaita-qt6

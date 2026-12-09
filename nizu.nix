@@ -75,7 +75,7 @@
   qt = {
     enable = true;
     platformTheme = "qt5ct";
-    # style = "adwaita-dark";
+    style = "adwaita-dark";
   };
 
   services = {
@@ -105,7 +105,8 @@
       };
       pulse.enable = true;
       wireplumber.enable = true;
-      jack.enable = true;
+      # introduces impurities
+      # jack.enable = true; 
       socketActivation = true;
     };
 
@@ -216,7 +217,6 @@
         unstable.ungoogled-chromium
 
         unstable.brave-origin
-        unstable.brave
 
         unstable.ladybird
 
@@ -456,6 +456,19 @@
       enable = true;
     };
 
+    brave = {
+      enable = true;
+      policies = {
+        BraveRewardsDisabled = true;
+        MetricsReportingEnabled = false;
+        SyncDisabled = true;
+      };
+    };
+
+    vlc = {
+      enable = true;
+    };
+
     # partition-manager.enable = true; # missing privileges
     gnome-disks.enable = true;
   };
@@ -484,7 +497,7 @@
 
       # Required
       glib
-      gtk2
+      # gtk2
       bzip2
 
       # Without these it silently fails
@@ -493,7 +506,9 @@
       alsa-lib
       cups
       dbus-glib
-      gnome2.GConf
+      # gnome2.GConf
+      # suggestion along with dconf
+      gsettings-desktop-schemas
       libcap
       libusb1
       nspr
@@ -549,16 +564,17 @@
       freeglut
       freetype
       gdk-pixbuf
-      libappindicator-gtk2
+      # libappindicator-gtk2
       libcaca
       libcanberra
-      libdbusmenu-gtk2
+      # libdbusmenu-gtk2
       libgcrypt
-      libindicator-gtk2
+      # libindicator-gtk2
       libjpeg
       libmikmod
       libpng
-      libpng12
+      # removed
+      # libpng12 
       librsvg
       libsamplerate
       libtheora
@@ -683,7 +699,7 @@
     yazi
 
     # gtk
-    gtk2
+    # gtk2
     gtk3
     gtk4
     gnome-themes-extra # renamed
@@ -777,7 +793,6 @@
     #   withLadspa = true;
     # })
     wireplumber
-    vlc
     clapper
     mpv
     (pkgs.wrapOBS {
